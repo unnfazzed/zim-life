@@ -15,6 +15,7 @@ weekend 2027**.
 | Document | What it is |
 |---|---|
 | [`docs/DECISIONS.md`](docs/DECISIONS.md) | Decisions made after the GDD. **Where it disagrees with the GDD, it wins.** |
+| [`docs/PLAN.md`](docs/PLAN.md) | The build plan: every stage in dependency order (Claude Design designs, Claude Code builds) |
 | [`docs/gdd/GDD-final-draft-2026-11-28.md`](docs/gdd/GDD-final-draft-2026-11-28.md) | The Game Design Document (final draft), as text |
 | [`docs/gdd/GDD-final-draft-2026-11-28.docx`](docs/gdd/GDD-final-draft-2026-11-28.docx) | The original Word file |
 

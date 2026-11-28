@@ -8,6 +8,13 @@
 
 A new owner decision goes into `docs/DECISIONS.md` in the same PR as the change that depends on it.
 
+## Design comes from Claude Design
+
+All visual and interaction design is made in Claude Design and lands unchanged in `design/handoff/<feature>-v<N>/`
+(tokens in `design/tokens/`). Code builds against the handoff: its README wins over the drawings, and copy is used
+verbatim. Never edit a handoff to match the code. Gaps go into `docs/DESIGN-DEVIATIONS.md` with owner approval, or
+back to Claude Design. The full loop and the stage order are in `docs/PLAN.md`.
+
 ## LyniaGo alignment
 
 LyniaGo is a real product (repository `unnfazzed/lynia`). Inside the game it is a **simulation** (DECISIONS L2): it may
