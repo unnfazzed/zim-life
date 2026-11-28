@@ -1,7 +1,12 @@
-# Zim Life — Decisions log, round 2 (28 Nov 2026)
+# Zim Life — Decisions log
 
-These decisions were made after reviewing the Game Design Document (Final Draft, 28 Nov 2026) against the LyniaGo
-codebase. Where they disagree with the GDD, this log wins. The GDD is in `docs/gdd/`.
+Owner decisions made after the Game Design Document's final draft (28 Nov 2026), most from a review against the LyniaGo
+codebase. **This log wins on any conflict.** Every decision here is already applied to the current design,
+[`docs/GDD.md`](GDD.md), where each change carries its tag (e.g. *[T1]*). The original final draft is kept unchanged in
+`docs/gdd/` as the record.
+
+**Adding a decision:** add a row here *and* apply it to `docs/GDD.md` (tagged), in the same PR as any change that
+depends on it.
 
 ## Time and seasons
 
