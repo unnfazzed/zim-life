@@ -1,2 +1,24 @@
-# zim-life
-revolutionary
+# Zim Life
+
+A free, multiplayer life simulator set in Harare, played in the phone browser. Mai, your mother back home, narrates it,
+and LyniaGo is the in-game transport, delivery and wallet partner.
+
+Draw a starting life, work, pay rent, survive load-shedding and make it in Harare alongside thousands of real players.
+
+## Status
+
+Design is done; the build has not started. Season 1 launches in the **3rd week of February 2027** and ends on **Easter
+weekend 2027**.
+
+## Documents
+
+| Document | What it is |
+|---|---|
+| [`docs/DECISIONS.md`](docs/DECISIONS.md) | Decisions made after the GDD. **Where it disagrees with the GDD, it wins.** |
+| [`docs/gdd/GDD-final-draft-2026-11-28.md`](docs/gdd/GDD-final-draft-2026-11-28.md) | The Game Design Document (final draft), as text |
+| [`docs/gdd/GDD-final-draft-2026-11-28.docx`](docs/gdd/GDD-final-draft-2026-11-28.docx) | The original Word file |
+
+## Planned stack
+
+Phaser (2D top-down) in the phone browser · a real-time room server · NestJS + PostgreSQL for accounts and the economy ·
+own Hetzner servers behind Cloudflare. See `docs/DECISIONS.md` § Build.
