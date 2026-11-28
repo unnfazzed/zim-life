@@ -23,3 +23,26 @@ weekend 2027**.
 
 Phaser (2D top-down) in the phone browser · a real-time room server · NestJS + PostgreSQL for accounts and the economy ·
 own Hetzner servers behind Cloudflare. See `docs/DECISIONS.md` § Build.
+
+## Develop
+
+Needs Node 22 and pnpm 10 (`corepack enable`).
+
+```bash
+pnpm install
+```
+
+```bash
+pnpm typecheck && pnpm test && pnpm build
+```
+
+```bash
+pnpm --filter @zim-life/client dev
+```
+
+| Path | What |
+|---|---|
+| `apps/client` | The game: Phaser 4 in the phone browser (Vite) |
+| `apps/api` | Accounts, money and the economy: NestJS 11 (PostgreSQL arrives in Stage 3) |
+| `packages/shared` | Game rules both sides use: the two clocks, inflation |
+| `design/` | Claude Design handoffs and tokens, never edited by code PRs |

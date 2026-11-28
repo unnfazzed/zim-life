@@ -36,10 +36,12 @@ under 5 MB an hour.
 **Depends on:** nothing.
 
 **Claude Code**
-- Repository layout (monorepo): `apps/client` (Phaser game), `apps/rooms` (real-time room server), `apps/api`
-  (NestJS), `packages/shared` (types, game rules, the price and clock maths), `design/`, `docs/`.
-- CI: typecheck, lint, unit tests, and a design-freeze check (a change under `design/` needs a deviation-ledger entry).
-- PR conventions, the branch policy, and `docs/DESIGN-DEVIATIONS.md`.
+- ✅ Repository layout (pnpm + Turbo monorepo): `apps/client` (Phaser 4 + Vite), `apps/api` (NestJS 11),
+  `packages/shared` (the clock and inflation maths, with tests), `design/`, `docs/`. `apps/rooms` (the real-time room
+  server) arrives in Stage 3, once the Stage 2 protocol spec has chosen Colyseus or Socket.IO + Redis.
+- ✅ CI: typecheck, unit tests, build, and a design-freeze check (changing or deleting an existing file under `design/`
+  needs a `docs/DESIGN-DEVIATIONS.md` entry; adding a new handoff is free). Lint comes with the first real feature code.
+- ✅ `docs/DESIGN-DEVIATIONS.md`; merge on green (DECISIONS P1).
 
 **Owner**
 - ~~Decide the merge policy~~: decided, merge on green as in LyniaGo (DECISIONS P1).
