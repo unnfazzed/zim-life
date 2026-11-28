@@ -8,6 +8,12 @@
 
 A new owner decision goes into `docs/DECISIONS.md` in the same PR as the change that depends on it.
 
+## Pull requests: merge on green (DECISIONS P1)
+
+Same as LyniaGo: any PR a Claude session opens here is squash-merged once CI is green and no review comments are
+unresolved, with no human click needed. Never merge on red; fix forward first. Before pushing, run the repo's checks
+locally (`pnpm typecheck && pnpm test` once Stage 0 lands).
+
 ## Design comes from Claude Design
 
 All visual and interaction design is made in Claude Design and lands unchanged in `design/handoff/<feature>-v<N>/`

@@ -42,7 +42,7 @@ under 5 MB an hour.
 - PR conventions, the branch policy, and `docs/DESIGN-DEVIATIONS.md`.
 
 **Owner**
-- Decide whether Claude-authored PRs here auto-merge on green (as in LyniaGo) or wait for approval.
+- ~~Decide the merge policy~~: decided, merge on green as in LyniaGo (DECISIONS P1).
 - Register domains and `@zimlife` handles now. Brand protection can't wait for launch.
 
 **Done when:** an empty app builds and tests in CI.

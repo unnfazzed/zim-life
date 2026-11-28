@@ -55,6 +55,12 @@ codebase. Where they disagree with the GDD, this log wins. The GDD is in `docs/g
 | B4 | **Back-end stack from the GDD stands:** NestJS + PostgreSQL for accounts, money and the economy; a real-time room server (Colyseus, or Socket.IO + Redis); the server decides every balance. |
 | B5 | **Repository: `unnfazzed/zim-life`** (the owner creates it). |
 
+## Process
+
+| # | Decision |
+|---|---|
+| P1 | **Pull requests and CI work as in LyniaGo** (owner, 2026-11-28). Every Claude-authored PR (interactive or scheduled) is squash-merged once CI is green and there are no unresolved review comments, without waiting for a human click. Never merge on red; fix forward first. Design-built PRs still attach screenshots against the handoff. |
+
 ## Still open (owner actions, not design decisions)
 
 - Spelling of "Hulengende" and "Jnr Spraggar"; music rights from the five artists, their labels or ZIMURA.
