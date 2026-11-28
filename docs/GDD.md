@@ -41,7 +41,13 @@ Mai is the tutorial, the comedy and the conscience: she reminds you about rent, 
 
 - **Reactions:** pride at promotions and new houses, worry at evictions and collapses
 
-- **Gossip:** what other players' families are saying, the December countdown
+- **Gossip:** what other players' families are saying, the season countdown
+
+- **Goals:** a checklist of today / this week / this season goals, with near-goal nudges *[R6]*
+
+- **Welcome back:** after two or more real days away, a hello, a free plate of sadza and what you missed *[R8]*
+
+Outside the game, Mai reaches players by **web push** once Zim Life is on the home screen: at most two a day, never at night, only about the game world, and never guilt about time away *[R4, S1]*.
 
 Players reply with choices (send money, promise later, ignore). Choices move a **Mai Bond** meter, which counts toward each season's homecoming (Easter in Season 1, December later) *[T3]*.
 
@@ -122,7 +128,7 @@ The first 10 minutes must hook the player, produce a shareable moment and teach 
 
 7.  **First event:** evening load-shedding; can't cook, so order sadza through the LyniaGo app and watch a biker deliver it *[L3]*.
 
-8.  **First social:** other players at the bhawa or braai spot; a prompt to join or start a mukando.
+8.  **First social:** other players at the bhawa or braai spot; a prompt to join or start a mukando. The first three days are built around making friends: kombi co-riders become one-tap friends, and Mai asks on Day 2 "Have you made friends there? Harare is hard alone." *[R9]*
 
 9.  **Sleep;** next morning shows Day 2 goals and the life goal for their starting life, plus the first lesson on inflation: bread at the tuckshop costs a little more than yesterday, and Mai warns, "Mwanangu, prices go up every week. Money that sits loses value. Buy land.".
 
@@ -518,7 +524,7 @@ Investing turns players from workers into owners: money that earns while you do 
 | LyniaGo taxi service | Buy taxis, take a cut of every trip                                       | Fuel price swings               |
 | Cattle kumusha       | Herd grows over time; raises Homecoming Score; needed for roora           | Drought, disease                |
 | Farming kumusha      | Plant maize in the rainy season (Nov–Mar), harvest later                  | Drought can wipe out the crop   |
-| Mukando              | Group savings with weekly payouts                                         | A member stops paying           |
+| Mukando              | Group savings with payouts every Wednesday, mukando day *[R1]*           | A member stops paying           |
 
 **All investments pay out daily** at 6pm (game time), after running costs; some days are bad days and pay little or nothing.
 
@@ -819,7 +825,7 @@ Harare Gossip: "Donnybrook: Borrowdale Mbinga's brand-new supercar lost to a Hig
 
 ~~**Harare Mayor elections**~~ — removed *[C2]*. Only UZ SRC elections run at launch.
 
-**Harare Gossip:** the city's loudest gossip page, an app on the in-game phone that turns real players' in-game lives into headlines, built for screenshots and sharing.
+**Harare Gossip:** the city's loudest gossip page, an app on the in-game phone that turns real players' in-game lives into headlines, built for screenshots and sharing. **Every active player is mentioned at least once a week**, through small sections anyone can earn (Spotted, Best dressed at Christ is King, Mbare's sharpest bargain, Hardest-working hwindi, Fastest biker, Movers) *[R2]*; see Engagement.
 
 - **"Breaking" headlines:** "Mbare vendor marries Borrowdale Mbinga! Sources say the roora was paid in cattle and promises."
 
@@ -867,7 +873,7 @@ Harare Gossip: "Donnybrook: Borrowdale Mbinga's brand-new supercar lost to a Hig
 
 - **Player listings:** players can also list in-game items (furniture, taxis, houses) for Zimcoins in a separate free section, using the game's protected player-to-player sales
 
-**Rules:** stories come only from in-game events and use character names; nothing players type is published as gossip; players can opt out of being featured; no real-world people named.
+**Rules:** stories come only from in-game events and use character names; nothing players type is published as gossip; players can opt out of being featured (opting out also turns off the weekly mention *[R2]*); no real-world people named.
 
 ## UZ campus life
 
@@ -1244,7 +1250,9 @@ Players pay real money (USD) only for looks and moments, never for Zimcoins or a
 
 **Payments:** Paynow for EcoCash, OneMoney, InnBucks and cards (Lynia already uses Paynow); payments go through the server and are confirmed before the item unlocks.
 
-**Numbers to watch:** share of players who buy anything (aim 2–5%), average spend per paying player, best-selling categories, gift share of sales.
+**Safeguards** *[S1]*: no paid randomness, no pay-to-skip, no "pay or lose it", no spending prompts after a loss, and a weekly spending cap per player ($10 to start, to test). Limited drops are fine, but never pushed at someone who just lost something. See Engagement.
+
+**Numbers to watch:** share of players who buy anything (aim 2–5%), average spend per paying player, best-selling categories, gift share of sales, and how many players hit the weekly cap (if many do, revisit it).
 
 ## Monetisation: billboards
 
@@ -1505,6 +1513,7 @@ Zimbabwean terms used across the game, for designers, developers and advertisers
 | Mbinga       | Rich, flamboyant person with new money                                                                |
 | Mukando      | Savings club where members take turns collecting the pot                                              |
 | Mushikashika | Unlicensed, cheap, risky taxi                                                                         |
+| Munyai       | The go-between who carries roora negotiations; in the game, a friend you invite *[R1]*                    |
 | Muzukuru     | Grandchild                                                                                            |
 | Peri-urban   | Areas on the city edge (Domboshava, Ziko, Harare South, Epworth) with cheap, often unregularised land |
 | Robots       | Traffic lights                                                                                        |

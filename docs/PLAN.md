@@ -76,10 +76,13 @@ under 5 MB an hour.
 **Depends on:** `docs/DECISIONS.md` (done). Runs alongside Stages 0–1.
 
 **Claude Code** writes each spec as a document plus code in `packages/shared`:
-- **Clock spec:** every recurring mechanic, which clock it runs on (DECISIONS T1), and the online/offline rules.
+- **Clock spec:** every recurring mechanic and which clock it runs on (DECISIONS T1), including the real-day beats (R3)
+  and Mai's push quiet hours (R4); the online/offline rules and the welcome-back trigger (R8).
 - **Economy spec plus simulator:** every way money enters (jobs, payouts, church, starting cash) and leaves (rent,
-  rates, upkeep, fuel, fines, fees, depreciation); inflation at 3% a week; asset growth; season rebasing. The simulator
-  plays thousands of bots through a season and must show new players can always survive, and that no strategy runs away.
+  rates, upkeep, fuel, fines, entry fees, depreciation; the LyniaGo Wallet has none, L4); inflation at 3% a week; asset
+  growth; season rebasing and season-gains rankings (E2); the Wednesday mukando rules (R1); welcome-back sadza and rent
+  grace (R8); coin-gift limits (A4). The simulator plays thousands of bots through a season, including players who stop
+  for days, and must show new players can always survive, nobody is punished for being away, and no strategy runs away.
 - **Data model:** accounts, characters, inventory, property, jobs, relationships, ledgers. Every Zimcoin movement is a
   ledger row decided by the server.
 - **Network protocol:** rooms, the intents a client may send, what the server sends nearby players, and a data-budget
