@@ -36,7 +36,7 @@ under 5 MB an hour.
 **Depends on:** nothing.
 
 **Claude Code**
-- ✅ Repository layout (pnpm + Turbo monorepo): `apps/client` (Phaser 4 + Vite), `apps/api` (NestJS 11),
+- ✅ Repository layout (pnpm + Turbo monorepo): `apps/client` (Three.js + Vite; it was Phaser until B2 changed), `apps/api` (NestJS 11),
   `packages/shared` (the clock and inflation maths, with tests), `design/`, `docs/`. `apps/rooms` (the real-time room
   server) arrives in Stage 3, once the Stage 2 protocol spec has chosen Colyseus or Socket.IO + Redis.
 - ✅ CI: typecheck, unit tests, build, and a design-freeze check (changing or deleting an existing file under `design/`
@@ -56,14 +56,16 @@ under 5 MB an hour.
 **Depends on:** nothing. Runs alongside Stage 0.
 
 **Claude Design**
-- Two or three visual styles for a 2D top-down Harare (GDD Next steps #1). The owner picks one.
+- Two or three low-poly 3D styles for Harare, seen from an isometric camera (GDD Next steps #1, DECISIONS B2). The owner
+  picks one.
 - The design system for the chosen style: tokens, type, icons, buttons, sheets and toasts.
-- Art bible: character base (male and female bodies, skin tones, hair, outfits as layers), tile and building style,
+- Art bible: character base (male and female bodies, skin tones, hair, outfits as layers), building and street-kit style (modular low-poly pieces, a small shared texture atlas),
   day/night and load-shedding lighting, and LyniaGo's in-game look (bikes, kombis, taxis, planes).
 
 **Claude Code**
-- A performance test of the chosen style in Phaser: a sample map plus 100 animated characters on a cheap Android in a
-  WhatsApp in-app browser. Report the frame rate, memory and download size back to Claude Design before art is mass-produced.
+- A performance test of the chosen style in Three.js: a sample district plus 100 animated (skinned, instanced where
+  possible) characters on a cheap Android in a WhatsApp in-app browser, including first-load size and a
+  low-quality fallback (fewer shadows, lower resolution). Report the frame rate, memory and download size back to Claude Design before art is mass-produced.
 
 **Done when:** the style is chosen, tokens are in `design/tokens/`, and the performance test passes.
 
