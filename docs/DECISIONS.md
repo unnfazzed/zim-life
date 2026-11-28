@@ -66,6 +66,23 @@ depends on it.
 |---|---|---|
 | G1 | **Anyone can enrol at UZ** (owner, 2026-11-28), not only players who drew "UZ Student". The only entry rule is **paying the semester fees first**. While enrolled, any student learns skills faster; the drawn UZ Student simply starts enrolled with fees due. Enrolled players keep their job, stall or hustle (lectures take game hours, so time is the limit, and missing too many lectures still risks failing). They choose where to live: keep their home, or pay for a hostel room (Manfred, New Complex, Swinton) or an off-campus place. Lectures, the library, exams, sups, attachment, graduation, campus status and SRC voting work as for any student. | "UZ Student: learns skills faster" as a starting-life advantage; UZ campus life described only for the drawn life |
 
+## Engagement
+
+All owner-approved 2026-11-28. Details and Zimbabwean specifics are in `docs/GDD.md` § Engagement.
+
+| # | Decision |
+|---|---|
+| R1 | **People who count on you are the spine of the game.** Mukando day is Wednesday (real calendar): the pot pays out only when everyone has paid, an absent player's share comes from their wallet or *their own* turn moves back, and nobody else loses money. Also: staff and tenants, a friend as **munyai** for roora, funeral contributions, live LyniaGo jobs. Absence costs a little standing, never someone's money or home. |
+| R2 | **Every active player gets at least one Harare Gossip mention a week**, from small sections (Spotted, Best dressed at Christ is King, Mbare's sharpest bargain, Hardest-working hwindi, Fastest biker, Movers), each with a WhatsApp-status share card. Opt-out stays. |
+| R3 | **A beat for every real day:** Mon prices, Tue Mbare market day and raid tip-offs, Wed mukando day, Thu kitchen parties and the weekend board, Fri night out, Sat braais, races and derby, Sun church, Best Dressed and the week in review. |
+| R4 | **Mai reaches players outside the game by web push only** (home-screen install). At most two a day, none 22:00–07:00 Harare time, players choose the kinds, only about the game world, never guilt about time away. No email or WhatsApp re-engagement at launch. |
+| R5 | **Five short tactile mini-games** (under a minute each): Hwindi call, Biker route, Mbare haggle, Braai master, Kombi/taxi run. Racing and golf remain the bigger skill games. |
+| R6 | **Always the next rung:** Mai's checklist with today / this week / this season goals, plus near-goal nudges ("4 places from the top 50 Hwindis"). |
+| R7 | **Players make the content:** "What's on tonight" posters at ranks, Mbare, UZ and townships; invites with RSVPs; Gossip covers the best events; rivalries encouraged. |
+| R8 | **Welcome back, never punished:** after two or more real days away, Mai greets the player with a free plate of sadza and a "what you missed" digest, and rent that fell due gets one extra game day of grace. |
+| R9 | **Friends by day 3:** the first three days are built around meeting people (bhawa, mukando prompt, Mai's "Harare is hard alone", kombi co-riders become one-tap friends). Measured from day one: return on days 1/7/30, session length, friends per player, Gossip mentions, mukando membership. |
+| S1 | **Spending safeguards:** no paid randomness (loot boxes, mystery packs), no pay-to-skip timers, no "pay or lose it", no paid streak recovery, no spending prompts after a loss (eviction, collapse, E-Kreator, arrest), a weekly spending cap per player ($10 to start, to test), and Mai never guilts players for being away. |
+
 ## Process
 
 | # | Decision |

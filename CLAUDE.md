@@ -42,6 +42,9 @@ run kombis, taxis and planes the real app doesn't. These rules still hold:
   Lagos Life had to reset balances after a money exploit; that must never be possible here.
 - **Zimcoins are never sold for real money and never cashed out.** Premium items are **looks only** (E1): no Respect,
   no advantage, and they can't be sold for Zimcoins.
+- **Spending safeguards (S1):** never build paid randomness (loot boxes, mystery packs), pay-to-skip timers,
+  "pay or lose it", paid streak recovery, or spending prompts after a loss; enforce the weekly spending cap on the
+  server; Mai's messages never guilt players for being away.
 - **Email-only sign-in** with a 6-digit code (A1). No phone numbers.
 - **18+ only** (A3); block and report on every player; chat filters on.
 - **The look is low-poly 3D seen from an isometric camera, in Three.js** (B2). Keep it cheap: low poly counts, a shared

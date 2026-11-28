@@ -108,6 +108,8 @@ under 5 MB an hour.
 
 **Owner:** Hetzner project and billing, the email-sending service, Cloudflare zone.
 
+**Engagement:** home-screen install and web push for Mai (R4: two a day max, quiet 22:00–07:00, per-kind opt-in); analytics events for return on days 1/7/30, session length, friends, Gossip mentions and mukando membership (R9).
+
 **Done when:** two phones sign in and see each other walk around a blank map on staging.
 
 ---
@@ -125,6 +127,8 @@ kombi or ZUPCO → first shift → load-shedding → a LyniaGo food order delive
 the first inflation lesson.
 
 **Owner:** play it with friends.
+
+**Engagement:** friends by day 3 (R9): the bhawa scene, the mukando prompt, kombi co-riders as one-tap friends; Mai's first today/this-week goals (R6).
 
 **Done when:** a new player gets through the first 10 minutes with no tutorial screen, and shares the draw card.
 
@@ -147,6 +151,8 @@ with the Mai Bond meter.
 - Inflation every real Monday, shown everywhere (banner, wallet, price tags, Mai).
 - The Mai message engine (triggers, starting life, replies, Mai Bond), plus random events (1–3 a day).
 
+**Engagement:** Mai's today / this week / this season checklist and near-goal nudges (R6); welcome back after two or more real days away, with a free plate of sadza, a "what you missed" digest and one game day of rent grace (R8); the real-day beats (R3); mini-games Hwindi call, Mbare haggle and Kombi/taxi run (R5).
+
 **Done when:** a player can live a full week on each of the 8 starting lives.
 
 ---
@@ -165,6 +171,8 @@ upgrades); kombi, taxi, luxury and air booking.
 - Biker, driver, hwindi and chauffeur jobs; fuel price moves fares; traffic-camera and spot fines; mushikashika and
   ZUPCO as the non-LyniaGo options.
 - Players owning and running a LyniaGo taxi service.
+
+**Engagement:** the Biker route mini-game, with tips depending on time (R5).
 
 **Done when:** a player orders food that another real player delivers, and pays the accepted price.
 
@@ -199,6 +207,8 @@ roora and the wedding event, mukando groups, gift flows, block and report.
 - Player-hosted events.
 
 **Owner:** who moderates, and how reports are handled.
+
+**Engagement:** Wednesday mukando day with its rules: the pot pays when everyone has paid, an absent player's share comes from their wallet or their turn moves back, and nobody else loses money (R1); a friend as munyai for roora; funeral contributions; "What's on tonight" posters and invites with RSVPs (R7).
 
 **Done when:** strangers can meet, chat, date, marry and run a mukando safely.
 
@@ -243,6 +253,8 @@ their running costs, church and tithe, UZ campus life, SRC elections.
 
 **Owner:** music rights from the five artists; venues for live shows and golf; what makes each uptown bar different.
 
+**Engagement:** the Braai master mini-game (R5); Thursday kitchen parties and the weekend board (R3).
+
 **Done when:** every GDD town-life activity can be played.
 
 ---
@@ -257,6 +269,8 @@ the Rich List, the Most Wanted board, raid tip-offs, classifieds.
 **Claude Code:** turning game events into headlines from templates (no player-typed text), the opt-out, the weekly Rich
 List ranking what was gained this season (E2) with a fair-play check, the Wanted board, true and false tip-offs, player
 classifieds.
+
+**Engagement:** the weekly mention guarantee for every active player, from small sections, with WhatsApp-status share cards (R2).
 
 **Done when:** a week of play produces a full, accurate Gossip feed and lists.
 
@@ -291,6 +305,8 @@ E-Kreator's adverts and collapse.
 
 **Owner:** a native Shona speaker checks every phrase; confirm the spellings of "Hulengende" and "Jnr Spraggar".
 
+**Engagement:** Mai's push messages (only about the game world, never guilt; R4) and the small-section Gossip templates (R2).
+
 **Done when:** no screen shows placeholder text.
 
 ---
@@ -312,6 +328,8 @@ report.
 
 **Owner:** the Paynow merchant account; check it takes UK and South African cards; validate prices with businesses and
 players.
+
+**Safeguards (S1):** no paid randomness, no pay-to-skip, no "pay or lose it" or paid streak recovery, no spending prompts after a loss, and a weekly spending cap per player ($10 to start).
 
 **Done when:** a real purchase unlocks an item, and a test advertiser books, goes live and gets a report.
 
@@ -372,6 +390,8 @@ launch moment.
 - Launch the first season.
 - Watch errors, the economy (money in vs out, odd transfers, earning caps), data use and queue length every day.
 - A weekly content drop (new items, events, Gossip specials).
+
+**Engagement:** watch the R9 numbers weekly and tune the hooks; keep the S1 safeguards in place.
 
 ## Stage 19 — After launch (parked in the GDD)
 
