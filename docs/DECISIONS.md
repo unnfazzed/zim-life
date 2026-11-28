@@ -98,3 +98,4 @@ All owner-approved 2026-11-28. Details and Zimbabwean specifics are in `docs/GDD
 - Business prices and payback times, job pay ladders.
 - Register domains and @zimlife handles (urgent: Lagos Life faced fake apps within days).
 - Whether Paynow accepts UK and South African cards for diaspora gifting.
+- Confirm or change the weekly spending cap (S1): $10 a week is a starting value to test.
