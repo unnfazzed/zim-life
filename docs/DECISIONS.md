@@ -50,7 +50,7 @@ codebase. Where they disagree with the GDD, this log wins. The GDD is in `docs/g
 | # | Decision |
 |---|---|
 | B1 | **Launch scope: the full GDD**, targeting the 3rd week of February 2027. |
-| B2 | **2D top-down, Phaser**, in the phone browser. |
+| B2 | **Low-poly 3D seen from an isometric camera, in Three.js**, in the phone browser (owner, 2026-11-28; it replaces "2D top-down, Phaser"). Lagos Life looks to be this style, and the owner wants Zim Life to match it. Three.js over Babylon.js for its smaller download. The Stage 1 cheap-phone test can still overturn the engine choice, but not the look. |
 | B3 | **Hosting: Zim Life's own Hetzner servers** (separate project from LyniaGo), with Cloudflare in front, the same pattern as LyniaGo. Replaces "Google Cloud africa-south1". |
 | B4 | **Back-end stack from the GDD stands:** NestJS + PostgreSQL for accounts, money and the economy; a real-time room server (Colyseus, or Socket.IO + Redis); the server decides every balance. |
 | B5 | **Repository: `unnfazzed/zim-life`** (the owner creates it). |
