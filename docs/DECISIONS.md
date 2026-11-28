@@ -55,6 +55,12 @@ codebase. Where they disagree with the GDD, this log wins. The GDD is in `docs/g
 | B4 | **Back-end stack from the GDD stands:** NestJS + PostgreSQL for accounts, money and the economy; a real-time room server (Colyseus, or Socket.IO + Redis); the server decides every balance. |
 | B5 | **Repository: `unnfazzed/zim-life`** (the owner creates it). |
 
+## Gameplay
+
+| # | Decision | Changes in GDD |
+|---|---|---|
+| G1 | **Anyone can enrol at UZ** (owner, 2026-11-28), not only players who drew "UZ Student". The only entry rule is **paying the semester fees first**. While enrolled, any student learns skills faster; the drawn UZ Student simply starts enrolled with fees due. Enrolled players keep their job, stall or hustle (lectures take game hours, so time is the limit, and missing too many lectures still risks failing). They choose where to live: keep their home, or pay for a hostel room (Manfred, New Complex, Swinton) or an off-campus place. Lectures, the library, exams, sups, attachment, graduation, campus status and SRC voting work as for any student. | "UZ Student: learns skills faster" as a starting-life advantage; UZ campus life described only for the drawn life |
+
 ## Process
 
 | # | Decision |
