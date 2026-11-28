@@ -56,7 +56,7 @@ under 5 MB an hour.
 **Depends on:** nothing. Runs alongside Stage 0.
 
 **Claude Design**
-- Two or three low-poly 3D styles for Harare, seen from an isometric camera (GDD Next steps #1, DECISIONS B2). The owner
+- Two or three low-poly 3D styles for Harare, seen from an isometric camera (DECISIONS B2). The owner
   picks one.
 - The design system for the chosen style: tokens, type, icons, buttons, sheets and toasts.
 - Art bible: character base (male and female bodies, skin tones, hair, outfits as layers), building and street-kit style (modular low-poly pieces, a small shared texture atlas),
@@ -124,7 +124,7 @@ load-shedding look.
 kombi or ZUPCO → first shift → load-shedding → a LyniaGo food order delivered by a biker → the bhawa → sleep → Day 2 and
 the first inflation lesson.
 
-**Owner:** play it with friends (GDD Next steps #4).
+**Owner:** play it with friends.
 
 **Done when:** a new player gets through the first 10 minutes with no tutorial screen, and shares the draw card.
 

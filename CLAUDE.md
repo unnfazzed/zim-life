@@ -2,17 +2,20 @@
 
 ## Which document wins
 
-1. **`docs/DECISIONS.md`**: decisions made by the owner after the GDD. Where it disagrees with the GDD, it wins.
-2. **`docs/gdd/GDD-final-draft-2026-11-28.md`**: the Game Design Document. Everything not overridden by DECISIONS.
-3. Code comments carry no authority over either. When the design is unclear, ask the owner; don't invent a rule.
+1. **`docs/DECISIONS.md`**: the owner's decisions after the GDD's final draft. It wins on any conflict.
+2. **`docs/GDD.md`**: the current Game Design Document, with every decision applied and tagged (e.g. *[T1]*). Read
+   this for any design question.
+3. `docs/gdd/` holds the original final draft (Markdown and .docx) as the record only. Never design from it, never edit it.
+4. Code comments carry no authority over any of these. When the design is unclear, ask the owner; don't invent a rule.
 
-A new owner decision goes into `docs/DECISIONS.md` in the same PR as the change that depends on it.
+A new owner decision goes into `docs/DECISIONS.md` **and** is applied to `docs/GDD.md` (tagged), in the same PR as the
+change that depends on it.
 
 ## Pull requests: merge on green (DECISIONS P1)
 
 Same as LyniaGo: any PR a Claude session opens here is squash-merged once CI is green and no review comments are
 unresolved, with no human click needed. Never merge on red; fix forward first. Before pushing, run the repo's checks
-locally (`pnpm typecheck && pnpm test` once Stage 0 lands).
+locally: `pnpm typecheck && pnpm test && pnpm build`.
 
 ## Design comes from Claude Design
 
@@ -41,6 +44,8 @@ run kombis, taxis and planes the real app doesn't. These rules still hold:
   no advantage, and they can't be sold for Zimcoins.
 - **Email-only sign-in** with a 6-digit code (A1). No phone numbers.
 - **18+ only** (A3); block and report on every player; chat filters on.
+- **The look is low-poly 3D seen from an isometric camera, in Three.js** (B2). Keep it cheap: low poly counts, a shared
+  texture atlas, instancing, a capped pixel ratio and a low-quality fallback.
 - **Low data:** target under 5 MB per hour of play. Must work in WhatsApp, TikTok and Facebook in-app browsers on cheap
   Android phones.
 

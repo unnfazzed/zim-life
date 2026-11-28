@@ -7,17 +7,19 @@ Draw a starting life, work, pay rent, survive load-shedding and make it in Harar
 
 ## Status
 
-Design is done; the build has not started. Season 1 launches in the **3rd week of February 2027** and ends on **Easter
-weekend 2027**.
+Design is done and Stage 0 (repo, CI, placeholder client and API) is built; see `docs/PLAN.md` for the stages. Season 1
+launches in the **3rd week of February 2027** and ends on **Easter weekend 2027**. The look is a low-poly 3D Harare seen
+from an isometric camera.
 
 ## Documents
 
 | Document | What it is |
 |---|---|
-| [`docs/DECISIONS.md`](docs/DECISIONS.md) | Decisions made after the GDD. **Where it disagrees with the GDD, it wins.** |
+| [`docs/GDD.md`](docs/GDD.md) | **The current Game Design Document**, with every decision applied and tagged |
+| [`docs/DECISIONS.md`](docs/DECISIONS.md) | The owner's decisions after the final draft, and why. **Wins on any conflict.** |
 | [`docs/PLAN.md`](docs/PLAN.md) | The build plan: every stage in dependency order (Claude Design designs, Claude Code builds) |
-| [`docs/gdd/GDD-final-draft-2026-11-28.md`](docs/gdd/GDD-final-draft-2026-11-28.md) | The Game Design Document (final draft), as text |
-| [`docs/gdd/GDD-final-draft-2026-11-28.docx`](docs/gdd/GDD-final-draft-2026-11-28.docx) | The original Word file |
+| [`docs/gdd/GDD-final-draft-2026-11-28.md`](docs/gdd/GDD-final-draft-2026-11-28.md) | The original final draft, as text (record only) |
+| [`docs/gdd/GDD-final-draft-2026-11-28.docx`](docs/gdd/GDD-final-draft-2026-11-28.docx) | The original Word file (record only) |
 
 ## Planned stack
 
