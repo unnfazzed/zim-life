@@ -148,15 +148,18 @@ These show how all the systems fit together in play. One game hour is one real m
 
 ### A week
 
-| Day          | What happens                                                                                                            |
-|--------------|-------------------------------------------------------------------------------------------------------------------------|
+| Day          | What happens |
+|---|---|
 | Monday (real calendar) | City-wide inflation banner (3%) and the price of bread; Harare Gossip's weekly price index *[T1, T2]* |
-| Every 5 game days played | Rent due (Mai warns the day before *[T4]*); shift workers' payday                                                                            |
-| Weekdays     | Work, lectures, hustles, raids, events (load-shedding, water cuts, funerals, family requests)                           |
-| Friday       | Uptown bars and K6 fill up; unpaid-tab arrests at Charge Office                                                         |
-| Saturday     | Braais at Mereki and KwaFatso, weddings, Donnybrook race day, weekend live shows, derby day at Rufaro                   |
-| Sunday       | Christ is King Church service and tithe; Lake Chivero getaways                                                          |
-| End of week  | Harare Rich List, Most Wanted board, who's dating who                                                                   |
+| Tuesday | Mbare market day: fresh stock; raid tip-offs start circulating *[R3]* |
+| Wednesday | Mukando day: contributions due, the week's pot pays out *[R1, R3]* |
+| Thursday | Kitchen parties; the "What's on this weekend" board fills up; the weekend ZESA schedule *[R3]* |
+| Every 5 game days played | Rent due (Mai warns the day before *[T4]*); shift workers' payday |
+| Weekdays     | Work, lectures, hustles, raids, events (load-shedding, water cuts, funerals, family requests) |
+| Friday       | Uptown bars and K6 fill up; unpaid-tab arrests at Charge Office |
+| Saturday     | Braais at Mereki and KwaFatso, weddings, Donnybrook race day, weekend live shows, derby day at Rufaro |
+| Sunday       | Christ is King Church service, tithe and Best Dressed *[R2]*; Lake Chivero getaways |
+| End of week  | Harare Rich List, Most Wanted board, who's dating who; every active player's weekly Gossip mention *[R2]* |
 
 ### A season (shown for the December Homecoming season; Season 1 ends at Easter *[T3]*)
 
@@ -1035,7 +1038,7 @@ Random events make each day different; social features make players come back; f
 
 - Friends list; send gifts through LyniaGo delivery
 
-- Mukando groups of 3–10 players with weekly payouts
+- Mukando groups of 3–10 players with weekly payouts on Wednesday, mukando day *[R1]*
 
 - Player-hosted events (braais, kitchen parties) that raise Social and Respect
 
@@ -1066,6 +1069,137 @@ Random events make each day different; social features make players come back; f
 - Daily earning caps per job and alerts on unusual transfers
 
 - Ads and sponsorships pay for the game; no buying power with real money at launch
+
+## Engagement: why players come back
+
+Novelty fades (Lagos Life's lesson), so Zim Life is built to give players reasons to come back. Every hook here is
+Zimbabwean, and none of it works by making players feel they can't stop *[S1]*.
+
+### People who count on you *[R1]*
+
+The strongest reason to return is that someone is depending on you. These are the spine of the game, not side features:
+
+- **Mukando day is Wednesday** (real calendar). The pot pays out only when every member has paid in, so the group
+  chat nudges whoever is late ("Ko iwe, mukando!"). Nobody loses money because someone is away: an absent player's
+  contribution comes from their wallet if they can afford it; otherwise **their own** turn moves to the back of the
+  queue.
+- **Your people:** hired staff wait for their wages, tenants for repairs, and your tuckshop sells more on days you
+  open it yourself.
+- **Roora needs a munyai:** the go-between who carries the negotiation must be a friend you invite. You can't do roora
+  alone.
+- **Funerals ("Pane hama yashaya"):** friends and mukando members are asked to contribute and attend; going raises
+  Respect and Social.
+- **Live LyniaGo jobs:** a real player is waiting for the sadza you're delivering on your bike.
+
+**Soft, never cruel:** being away costs a little standing in the group (a "where were you?" from the chairperson),
+never another player's money or your home.
+
+### Everyone makes Harare Gossip *[R2]*
+
+Being in the news is the best hook in the game, so every active player is **guaranteed at least one mention a week**,
+from small sections that anyone can earn:
+
+- **Spotted:** "Spotted at Copacabana: Tafadzwa filled three kombis before 8am."
+- **Best dressed at Christ is King** (Sunday).
+- **Mbare's sharpest bargain**, **Hardest-working hwindi**, **Fastest biker in the Avenues**.
+- **Movers:** "Up 12 places on the Ghetto Yut list this week."
+
+Each mention comes with a **share card** sized for WhatsApp status. Players can still opt out of Gossip altogether.
+
+### A beat for every real day *[R3]*
+
+Each real day has its own reason to log in, on the real calendar *[T1]*:
+
+| Day | What happens |
+|---|---|
+| Monday | New prices: the inflation banner, the price of bread, Mai's Monday call |
+| Tuesday | Mbare market day: fresh stock at Mbare Musika; raid tip-offs for the week start circulating |
+| Wednesday | Mukando day: contributions are due and the week's pot pays out |
+| Thursday | Kitchen parties and the "What's on this weekend" board fills up; the ZESA schedule for the weekend is published |
+| Friday | Friday night: uptown bars, K6, house parties; month-end Fridays bring the payday rush |
+| Saturday | Braais at Mereki and KwaFatso, weddings, Donnybrook race day, derby day at Rufaro, live shows |
+| Sunday | Christ is King Church and Best Dressed; Lake Chivero; the Rich List and Gossip's week in review |
+
+### Mai reaches you outside the game *[R4]*
+
+Players can add Zim Life to their home screen and turn on **web push notifications** (free; works on Android
+Chrome, and on iPhone once installed). Mai's messages arrive as notifications, in her own voice:
+"Mwanangu, your mukando pays out tonight." "Rent is tomorrow. Do you have it?"
+
+- At most **two a day**, never at night (22:00–07:00 Harare time), and players choose which kinds they get.
+- **Only about the game world:** mukando, rent, an order, a friend's wedding, a Gossip mention. Never guilt about time
+  away ("You haven't played in 3 days") *[S1]*.
+- No email or WhatsApp re-engagement at launch.
+
+### Play you can feel *[R5]*
+
+The minutes between menus are filled with five short, tactile mini-games, each under a minute and each tied to a
+Zimbabwean scene. All five feed skills and earnings:
+
+1. **Hwindi call (Copacabana):** shout passengers in on the beat ("2 vasara, handei!") to fill your kombi before the rival
+   kombi does. Builds Charm.
+2. **Biker route (LyniaGo):** pick a route through the Avenues and the CBD: dodge potholes, wait at robots (or risk a
+   camera fine), and arrive before the sadza gets cold. Builds Driving; tips depend on time.
+3. **Mbare haggle:** push the price down (buying) or hold it up (selling) without losing the customer. Builds Hustle.
+4. **Braai master:** turn the boerewors and chicken at the right moment; a perfect braai impresses your group.
+   Builds Social and Respect.
+5. **Kombi and taxi run:** drive the route, stop for passengers, avoid potholes and spot fines. Builds Driving.
+
+Donnybrook racing and golf stay as the bigger skill games.
+
+### Always the next rung *[R6]*
+
+Mai's chat shows a checklist with three goals at once:
+
+- **Today:** something you can finish this session ("Pay for ZESA tokens, go to work, eat proper food").
+- **This week:** e.g. pay rent on time and move up a housing tier.
+- **This season:** your place in your starting life's Rich List category.
+
+Near-goal nudges show how close the next rung is: "You're 4 places from the top 50 Hwindis." "One more shift for a
+promotion."
+
+### Players make the content *[R7]*
+
+Lagos Life has 274 activities; Zim Life won't out-write that, so players make the content. Hosts get real tools:
+
+- **"What's on tonight" posters** on the walls at Copacabana, Mbare, UZ and the townships list player-hosted braais,
+  house parties, kitchen parties, mukando meetings and SRC rallies.
+- **Invites** in the in-game chat, with RSVPs.
+- **Gossip covers the best events** ("Mt Pleasant house party: half of UZ was there").
+- Rivalries are encouraged: two vendors at Mbare, two hwindis on the same route, rival SRC campaigns.
+
+### Welcome back, never punished *[R8]*
+
+Needs already pause while you're offline. When a player returns after two or more real days away:
+
+- Mai says hello ("Wakadii mwanangu? We missed you. Eat something first.") with a **free plate of sadza** (Hunger
+  restored).
+- **What you missed:** a short Gossip digest of friends' news, mukando payouts and what changed in the city.
+- Rent that fell due while away gets **one extra game day of grace**.
+
+Nobody comes back to a disaster.
+
+### Friends by day 3 *[R9]*
+
+In other games, a player with three or more friends by day 3 is the strongest sign they'll stay, so the first three
+days are designed around meeting people:
+
+- The first session's bhawa scene and mukando prompt *(First session storyboard)*.
+- Day 2 and 3 goals from Mai: "Have you made friends there? Harare is hard alone."
+- People you share kombi rides with become "seen around" contacts, one tap from becoming friends.
+
+**What gets measured from day one:** the share of players who return on day 1, 7 and 30; session length; friends per
+player; Gossip mentions per player; mukando membership.
+
+### Spending safeguards *[S1]*
+
+Players spend real EcoCash, many on tight budgets, and LyniaGo's name is on the game. So:
+
+- **No paid randomness:** no loot boxes, no mystery packs. Free random rewards, like the church blessing, are fine.
+- **No pay-to-skip timers**, no "pay or lose it", no paid streak recovery.
+- **No spending prompts after a loss:** none after an eviction, a collapse, an E-Kreator loss or an arrest.
+- **A weekly spending cap** per player: $10 a week to start, a value to test.
+- **Mai never guilts anyone for being away** from the game.
 
 ## Monetisation: player purchases
 
@@ -1284,6 +1418,7 @@ Every decision taken while designing Zim Life (27–28 November 2026), including
 | Money gifts      | Allowed to friends, with a daily limit and no request button                                                                                                        |
 | Monetisation     | Focus on player purchases (cosmetics, Season Pass, gifting) and billboards plus classifieds; ads clickable to WhatsApp or websites                                  |
 | Premium items    | Looks only, no Respect *[E1]*; can't be sold for Zimcoins                                                                                             |
+| Engagement       | Social obligation, a weekly Gossip mention for everyone, a beat for every real day, Mai by web push, five mini-games, session goals, player-hosted events, welcome back, friends by day 3 *[R1–R9]*; spending safeguards *[S1]* |
 | Multiplayer      | Live shared city from launch day; low-poly 3D, isometric *[B2]*                                                                                                                                    |
 | Removed          | Betting on football; forex trading; relationship drama; real politics, parties and politicians; tribal jokes; police brutality                                      |
 | Renamed          | Harare Post became Harare Gossip; the E-Creator parody became E-Kreator                                                                                             |
